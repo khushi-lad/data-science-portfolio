@@ -36,5 +36,5 @@ A collection of Python-based statistical modelling and machine learning projects
 - [`ModelSelection.ipynb`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/ModelSelection.ipynb) – cross-validation, feature selection, and ridge regression for predictive modeling
   - Data: [`kaiser.csv`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/kaiser.csv)
 - [`NeuralNetworks.ipynb`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/NeuralNetworks.ipynb) – neural network implementation from scratch, backpropagation, and image classification
-- ['TreeBasedModels.ipynb`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/TreeBasedModels.ipynb) – decision trees, Gini impurity, gradient boosting
+- [`TreeBasedModels.ipynb`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/TreeBasedModels.ipynb) – decision trees, Gini impurity, gradient boosting
 - [`DimensionalityReduction.ipynb`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/DimensionalityReduction.ipynb) – autoencoders and denoising autoencoders for dimensionality reduction
