@@ -10,7 +10,7 @@ Welcome to my portfolio! This repository highlights my projects in **data scienc
 - [`Logistic Regression`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/README.md) – Binary classification using logistic models, likelihood estimation, and probability modeling.  
 - [`Model Selection`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/README.md) – Cross-validation, feature selection, ridge regression, and bias-variance tradeoff analysis.  
 - [`Neural Networks`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/README.md) – Neural network implementation from scratch, backpropagation, and PyTorch-based image classification.
-- [`Tree Based Models`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/README.md) – Decision trees, Gini impurity, gradient boosting, and LightGBM.
+- [`Tree Based Models`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/README.md) – Decision trees, Gini impurity, and gradient boosting using LightGBM.
 - [`Dimensionality Reduction`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/README.md) – Autoencoders and denoising autoencoders for data compression and reconstruction.
 
 ---
