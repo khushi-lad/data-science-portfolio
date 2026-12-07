@@ -22,12 +22,11 @@ Welcome to my portfolio! This repository highlights my projects in **data scienc
 ## 🛠️ Technical Skills
 - **Languages:** Python, SQL, R, Java, C
 - **Data Analysis:** Pandas, NumPy, SciPy, Excel
-- **Machine Learning:** Scikit-Learn
+- **Machine Learning:** Scikit-Learn, PyTorch, LightGBM
 - **Visualization:** Matplotlib, Seaborn, Tableau, Power BI
 - **Tools:** VS Code, RStudio, Jupyter Notebook, PyCharm, Google Colab, GitHub, GitLab, Git 
 
 ---
 
 ## 📬 Contact
-- **Email:** khushilad27@gmail.com
 - **LinkedIn:** www.linkedin.com/in/khushi-lad-datascience-uwo
