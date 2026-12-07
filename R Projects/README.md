@@ -11,7 +11,6 @@ A collection of R scripts focused on statistical analysis, simulation, and infer
 - Data visualization using base R graphics  
 
 ## 💡 Concepts Used
-- Exploratory data analysis  
 - Monte Carlo simulation  
 - Random number generation and testing  
 - Bootstrap inference  
@@ -23,9 +22,9 @@ A collection of R scripts focused on statistical analysis, simulation, and infer
 2. Run the scripts sequentially
 
 ## 📂 Files
-- [`stats_functions.R`](https://github.com/khushi-lad/data-science-portfolio/blob/main/R%20Projects/stats_functions.R) – custom statistical functions, exploratory analysis, and visualization
+- [`StatsFunctions.R`](https://github.com/khushi-lad/data-science-portfolio/blob/main/R%20Projects/StatsFunctions.R) – custom statistical functions, exploratory analysis, and visualization
   - Data: [`gt1880.2025.csv`](https://github.com/khushi-lad/data-science-portfolio/blob/main/R%20Projects/gt1880.2025.csv)
-- [`monte_carlo_simulation.R`](https://github.com/khushi-lad/data-science-portfolio/blob/main/R%20Projects/monte_carlo_simulation.R) – simulation-based methods, randomness testing, and Monte Carlo inference  
-- [`bootstrap_time_series.R`](https://github.com/khushi-lad/data-science-portfolio/blob/main/R%20Projects/bootstrap_time_series.R) – bootstrap techniques, time series modeling, and trend analysis
+- [`MonteCarloSimulation.R`](https://github.com/khushi-lad/data-science-portfolio/blob/main/R%20Projects/MonteCarloSimulation.R) – simulation-based methods, randomness testing, and Monte Carlo inference  
+- [`BootstrapTimeSeries.R`](https://github.com/khushi-lad/data-science-portfolio/blob/main/R%20Projects/BootstrapTimeSeries.R) – bootstrap techniques, time series modeling, and trend analysis
   - Data: [`gt1880.2025.csv`](https://github.com/khushi-lad/data-science-portfolio/blob/main/R%20Projects/gt1880.2025.csv)
   - Data: [`huron.R`](https://github.com/khushi-lad/data-science-portfolio/blob/main/R%20Projects/huron.R)
