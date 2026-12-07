@@ -17,14 +17,11 @@ A collection of Python-based statistical modelling and machine learning projects
 - Multiple linear regression  
 - Logistic regression for binary classification  
 - Maximum likelihood estimation  
-- Cross-validation and model evaluation
-- Feature selection and model comparison  
+- Cross-validation and feature selection for model evaluation 
 - Regularization and bias-variance tradeoff
 - Neural networks and backpropagation
-- Decision trees and Gini impurity
-- Gradient boosting and ensemble learning
-- Dimensionality reduction and representation learning
-- Autoencoders and reconstruction error
+- Decision trees and gradient boosting
+- Dimensionality reduction and autoencoders
 
 ## ▶️ How to Run
 1. Open the `.ipynb` files in Jupyter Notebook or VS Code
@@ -32,10 +29,12 @@ A collection of Python-based statistical modelling and machine learning projects
 3. Run the notebooks sequentially from top to bottom
 
 ## 📂 Files
-- [`multiple_regression.ipynb`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/multiple_regression.ipynb) – multiple linear regression, exploratory data analysis, and interpretation of regression coefficients
+- [`MultipleRegression.ipynb`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/MultipleRegression.ipynb) – multiple linear regression, exploratory data analysis, and interpretation of regression coefficients
   - Data: [`possum.csv`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/possum.csv)
-- [`logistic_regression.ipynb`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/logistic_regression.ipynb) – logistic regression from scratch, likelihood-based optimization, and binary classification modeling  
+- [`LogisticRegression.ipynb`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/LogisticRegression.ipynb) – logistic regression from scratch, likelihood-based optimization, and binary classification modeling  
   - Data: [`gifted.csv`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/gifted.csv)
-- [`model_selection.ipynb`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/model_selection.ipynb) – cross-validation, feature selection, and ridge regression for predictive modeling
+- [`ModelSelection.ipynb`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/ModelSelection.ipynb) – cross-validation, feature selection, and ridge regression for predictive modeling
   - Data: [`kaiser.csv`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/kaiser.csv)
-- [
+- [`NeuralNetworks.ipynb`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/NeuralNetworks.ipynb) – neural network implementation from scratch, backpropagation, and image classification
+- ['TreeBasedModels.ipynb`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/TreeBasedModels.ipynb) – decision trees, Gini impurity, gradient boosting
+- [`DimensionalityReduction.ipynb`](https://github.com/khushi-lad/data-science-portfolio/blob/main/Python%20Projects/DimensionalityReduction.ipynb) – autoencoders and denoising autoencoders for dimensionality reduction
