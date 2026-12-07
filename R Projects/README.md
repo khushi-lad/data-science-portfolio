@@ -22,7 +22,7 @@ A collection of R scripts focused on statistical analysis, simulation, and infer
 2. Run the scripts sequentially
 
 ## 📂 Files
-- [`StatsFunctions.R`](https://github.com/khushi-lad/data-science-portfolio/blob/main/R%20Projects/StatsFunctions.R) – custom statistical functions, exploratory analysis, and visualization
+- [`StatisticalFunctions.R`](https://github.com/khushi-lad/data-science-portfolio/blob/main/R%20Projects/StatsFunctions.R) – custom statistical functions, exploratory analysis, and visualization
   - Data: [`gt1880.2025.csv`](https://github.com/khushi-lad/data-science-portfolio/blob/main/R%20Projects/gt1880.2025.csv)
 - [`MonteCarloSimulation.R`](https://github.com/khushi-lad/data-science-portfolio/blob/main/R%20Projects/MonteCarloSimulation.R) – simulation-based methods, randomness testing, and Monte Carlo inference  
 - [`BootstrapTimeSeries.R`](https://github.com/khushi-lad/data-science-portfolio/blob/main/R%20Projects/BootstrapTimeSeries.R) – bootstrap techniques, time series modeling, and trend analysis
